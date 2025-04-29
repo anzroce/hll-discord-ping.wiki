@@ -79,11 +79,12 @@ Create a restart script on the host for the map voting enforce to work
 
 `sudo vi restart_hll_utils.sh`
 
-_--contents ->_
-#!/bin/bash
-cd /opt/hll_discord_utils/
-sudo docker compose down
-sudo docker compose up -d
+contents - 
+
+`#!/bin/bash`
+`cd /opt/hll_discord_utils/`
+`sudo docker compose down`
+`sudo docker compose up -d`
 
 1. Make it executable:
 
