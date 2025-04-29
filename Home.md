@@ -72,8 +72,8 @@ Time to run the container!
 
 `docker compose up -d`
 
+# example screenshots
 
-example screenshots
 ![image](https://github.com/user-attachments/assets/ee38f851-544c-40bf-b31e-f856275f2141)
 
 
