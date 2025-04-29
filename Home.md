@@ -5,47 +5,50 @@ Screenshots underneath install instructions.
 Discord Setup
 Written assuming you do not know discord bots and are setting this up for private deployment to your server
 
-* * > > * * Register yourself at https://discord.com/developers/docs/intro
-* * > > * * Create a new application
-* * > > * * Instalation Settings
-* * > > * * Instalation Context Uncheck User Installs and Leave Guid Install Checked
-* * > > * * Install Link Set to None
-* * > > * * Bot Settings
-* * > > * * Give Bot a Name
-* * > > * * Uncheck Public Bots
-* * > > * * Uncheck if checked Require Oauth 2 Code Grant
-* * > > * * Check: Presense Intent, Server Membrs Intent, Message Contentent Intent
-* * > > * * Reset Token (Scroll Up)
-* * > > * * Save this token as you will need it later
-* * > > * * Install Bot
-* * > > * * Go to OAuth2 and Scroll to OAuth2 URL Generator
-* * > > * * In Scopes Select
-* * > > * * application.commands (2nd column)
-* * > > * * bot (3rd column)
-* * > > * * In Bot Permisions Select
-* * > > * * View Channels
-* * > > * * Create Private Threads
-* * > > * * Create Polls
-* * > > * * Send Messages
-* * > > * * Manage Threads
-* * > > * * Send Messages in Threads
-* * > > * * Read Message History
+> 1. Register yourself at https://discord.com/developers/docs/intro
+> 1. Create a new application
+> 1. Instalation Settings
+> 1. Instalation Context Uncheck User Installs and Leave Guid Install Checked
+> 1. Install Link Set to None
+> 1. Bot Settings
+> 1. Give Bot a Name
+> 1. Uncheck Public Bots
+> 1. Uncheck if checked Require Oauth 2 Code Grant
+> 1. Check: Presense Intent, Server Membrs Intent, Message Contentent Intent
+> 1. Reset Token (Scroll Up)
+> 1. Save this token as you will need it later
+> 1. Install Bot
+> 1. Go to OAuth2 and Scroll to OAuth2 URL Generator
+> 1. In Scopes Select
+> 1. application.commands (2nd column)
+> 1. bot (3rd column)
+> 1. In Bot Permisions Select
+> 1. View Channels
+> 1. Create Private Threads
+> 1. Create Polls
+> 1. Send Messages
+> 1. Manage Threads
+> 1. Send Messages in Threads
+> 1. Read Message History
 ***Take Generated Link and Open it in a new window to install
 
 ## Step 2 Ping Program Setup
 
 _Change Folder to opt:_
-cd /opt
+
+`cd /opt`
 
 _Use git to clone the repository:_
-sudo git clone https://github.com/sctewa1/hll-discord-ping.git
+
+`sudo git clone https://github.com/sctewa1/hll-discord-ping.git`
 
 _Get in the newly created folder:_
-cd hll-discord-ping
+
+`cd hll-discord-ping`
 
 _Edit the config file _
 
-sudo vi config.jsonc or Nano config.jsonc
+`sudo vi config.jsonc or Nano config.jsonc`
 
 {
     DISCORD_TOKEN: "<Bot token from Developer Portal",
@@ -67,7 +70,7 @@ sudo vi config.jsonc or Nano config.jsonc
 
 Time to run the container!
 
-docker compose up -d
+`docker compose up -d`
 
 
 example screenshots
