@@ -68,6 +68,27 @@ _Edit the config file _
     "HLL_DISCORD_UTILS_DIR": "/opt/hll_discord_utils/"
 }
 
+
+##Step 3 Vote Bot restarter script
+Create a restart script on the host for the map voting enforce to work
+1. On the host machine (Debian/ubunto server), create a small script:
+
+`cd /opt/hll_discord_utils/`
+
+1. edit the file
+
+`sudo vi restart_hll_utils.sh`
+
+_--contents ->_
+#!/bin/bash
+cd /opt/hll_discord_utils/
+sudo docker compose down
+sudo docker compose up -d
+
+1. Make it executable:
+
+`sudo chmod +x /opt/hll_discord_utils/restart_hll_utils.sh`
+
 Time to run the container!
 
 `docker compose up -d`
