@@ -53,39 +53,23 @@ _Edit the config file _
 
 ```jsonc
 {
-    DISCORD_TOKEN: "<Bot token from Developer Portal>", // Discord bot token
-    CHANNEL_ID: 1123556, // Channel ID for moderator chat
-    API_BEARER_TOKEN: "DJANGO token from RCON", // API auth token
-    API_BASE_URL: "http://rcon.example.com:8010", // Base URL of RCON API
-    TIMEZONE: "Australia/Sydney", // Timezone for scheduled jobs
-
-    SCHEDULED_JOB_1_TIME: "2345", // 24h format (HHMM)
-    SCHEDULED_JOB_1_PING: 550, // Max ping for autokick
-
-    SCHEDULED_JOB_2_TIME: "1512", 
+    DISCORD_TOKEN: "<go find your big long number",
+    CHANNEL_ID: 1123556,
+    CHANNEL_ID_stats: 1394286323447365642,
+    API_BEARER_TOKEN: "DJANGO token from RCON",
+    API_BASE_URL: "should know this probablky will end in :8010",
+    DB_URL: "postgresql://rcon:YOURdbPASSWORDinEnvFileForRCON@postgres:5432/rcon",
+    TIMEZONE: "Australia/Sydney",
+    SCHEDULED_JOB_1_TIME: "2345",
+    SCHEDULED_JOB_1_PING: 550,
+    SCHEDULED_JOB_2_TIME: "1512",
     SCHEDULED_JOB_2_PING: 320,
-
-    USER_ID: 1004,
-    GROUP_ID: 1004,
-
-    LOG_DIR: "/opt/ping_setter_hll/logs",
-    HLL_DISCORD_UTILS_CONFIG: "/opt/hll_discord_utils/config.json",
-    HLL_DISCORD_UTILS_DIR: "/opt/hll_discord_utils/"
+    LOG_DIR: "/opt/ping_setter_hll/logs"
 }
 ```
 
-## Step 3 Vote Bot restarter script
-Create a restart script on the host for the map voting enforce to work
-On the host machine (Debian/ubunto server), create a small script:
 
-`cd /opt/hll_discord_utils/`
-
-edit the file
-
-`sudo vi restart_hll_utils.sh`
-
-contents - 
-
+to down and up the container- 
 ```bash
 #!/bin/bash
 cd /opt/hll_discord_utils/
@@ -94,14 +78,6 @@ sudo docker compose up -d
 ```
 
 
-
-Make it executable:
-
-`sudo chmod +x /opt/hll_discord_utils/restart_hll_utils.sh`
-
-Time to run the container!
-
-`docker compose up -d`
 
 # example screenshots
 
